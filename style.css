@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333333;
+    transition: 0.3s;
+}
+
+/* Dark mode */
+body.dark {
+    background: #121212;
+    color: #f4f4f4;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #222;
+    color: #fff;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d400c9;
+}
+
+/* Header buttons */
+.header-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 4rem 10%;
+    background: #fff;
+}
+
+body.dark section {
+    background: #1e1e1e;
+}
+
+/* Home */
+#home {
+    height: 90vh;
+    background: #222;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 3rem;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #222;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    border-radius: 5px;
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.project {
+    background: #f4f4f4;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+body.dark .project {
+    background: #2a2a2a;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Responsive */
+#menuBtn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    nav {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #222;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+}
+
+   
